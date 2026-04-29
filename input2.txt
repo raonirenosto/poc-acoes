@@ -1,0 +1,330 @@
+
+TGAR11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+521,00
+R$ 0,72
+R$ 375,12
+R$ 375,12
+
+TRXF11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+553,00
+R$ 0,93
+R$ 514,29
+R$ 514,29
+
+VISC11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+441,00
+R$ 0,84
+R$ 370,44
+R$ 370,44
+
+BRCO11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+280,00
+R$ 0,92
+R$ 257,60
+R$ 257,60
+
+FATN11
+FIIs
+A Receber
+Dividendos
+07/04/2026
+15/04/2026
+645,00
+R$ 0,80
+R$ 516,00
+R$ 516,00
+
+PMLL11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+501,00
+R$ 1,00
+R$ 501,00
+R$ 501,00
+
+KNRI11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+215,00
+R$ 1,10
+R$ 236,50
+R$ 236,50
+
+XPLG11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+359,00
+R$ 0,82
+R$ 294,38
+R$ 294,38
+
+HGLG11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+227,00
+R$ 1,10
+R$ 249,70
+R$ 249,70
+
+HGRU11
+FIIs
+A Receber
+Dividendos
+31/03/2026
+15/04/2026
+237,00
+R$ 0,95
+R$ 225,15
+R$ 225,15
+
+GARE11
+FIIs
+Pago
+Dividendos
+31/03/2026
+08/04/2026
+5.867,00
+R$ 0,08
+R$ 486,96
+R$ 486,96
+
+XPML11
+FIIs
+Pago
+Dividendos
+18/03/2026
+25/03/2026
+299,00
+R$ 0,92
+R$ 275,08
+R$ 275,08
+
+BTLG11
+FIIs
+Pago
+Dividendos
+13/03/2026
+25/03/2026
+303,00
+R$ 0,80
+R$ 242,40
+R$ 242,40
+
+TGAR11
+FIIs
+Pago
+Dividendos
+27/02/2026
+13/03/2026
+521,00
+R$ 0,72
+R$ 375,12
+R$ 375,12
+
+TRXF11
+FIIs
+Pago
+Dividendos
+27/02/2026
+13/03/2026
+553,00
+R$ 0,93
+R$ 514,29
+R$ 514,29
+
+VISC11
+FIIs
+Pago
+Dividendos
+27/02/2026
+13/03/2026
+441,00
+R$ 0,84
+R$ 370,44
+R$ 370,44
+
+BRCO11
+FIIs
+Pago
+Dividendos
+27/02/2026
+13/03/2026
+280,00
+R$ 0,92
+R$ 257,60
+R$ 257,60
+
+FATN11
+FIIs
+Pago
+Dividendos
+05/03/2026
+13/03/2026
+645,00
+R$ 0,80
+R$ 516,00
+R$ 516,00
+
+PMLL11
+FIIs
+Pago
+Dividendos
+27/02/2026
+13/03/2026
+454,00
+R$ 1,00
+R$ 454,00
+R$ 454,00
+
+KNRI11
+FIIs
+Pago
+Dividendos
+27/02/2026
+13/03/2026
+215,00
+R$ 1,10
+R$ 236,50
+R$ 236,50
+
+XPLG11
+FIIs
+Pago
+Dividendos
+27/02/2026
+13/03/2026
+310,00
+R$ 0,82
+R$ 254,20
+R$ 254,20
+
+HGLG11
+FIIs
+Pago
+Dividendos
+27/02/2026
+13/03/2026
+227,00
+R$ 1,10
+R$ 249,70
+R$ 249,70
+
+PVBI11
+FIIs
+Pago
+Dividendos
+27/02/2026
+06/03/2026
+385,00
+R$ 0,45
+R$ 173,25
+R$ 173,25
+
+GARE11
+FIIs
+Pago
+Dividendos
+27/02/2026
+06/03/2026
+5.867,00
+R$ 0,08
+R$ 486,96
+R$ 486,96
+
+XPML11
+FIIs
+Pago
+Dividendos
+18/02/2026
+25/02/2026
+299,00
+R$ 0,92
+R$ 275,08
+R$ 275,08
+
+BTLG11
+FIIs
+Pago
+Dividendos
+13/02/2026
+25/02/2026
+303,00
+R$ 0,80
+R$ 242,40
+R$ 242,40
+
+TGAR11
+FIIs
+Pago
+Dividendos
+30/01/2026
+13/02/2026
+521,00
+R$ 0,71
+R$ 369,91
+R$ 369,91
+
+TRXF11
+FIIs
+Pago
+Dividendos
+30/01/2026
+13/02/2026
+498,00
+R$ 0,93
+R$ 463,14
+R$ 463,14
+
+VISC11
+FIIs
+Pago
+Dividendos
+30/01/2026
+13/02/2026
+441,00
+R$ 0,84
+R$ 370,44
+R$ 370,44
+
+BRCO11
+FIIs
+Pago
+Dividendos
+30/01/2026
+13/02/2026
+280,00
+R$ 0,87
+R$ 243,60
+R$ 243,60
